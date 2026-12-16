@@ -1,14 +1,36 @@
 # Excel Unit Technology — KSA
-> Saudi Arabia subsidiary of Excel Unit Technology Ltd (Hong Kong), authorized CommScope (SYSTIMAX, NETCONNECT) and CPI Chatsworth distribution. Licensed for trading & import in the Kingdom of Saudi Arabia (CR 7054452607, Riyadh). 2,000+ products ex-stock with air freight to Riyadh, Jeddah and Dammam. Arabic-first website.
+> Saudi Arabia subsidiary of Excel Unit Technology Ltd (Hong Kong), an authorized CommScope (SYSTIMAX, NETCONNECT) and CPI Chatsworth distributor established in 2010. Licensed for trading and import in the Kingdom of Saudi Arabia (CR 7054452607, Riyadh). 2,000+ products ex-stock with air freight to Riyadh, Jeddah and Dammam. Arabic-first website with a full English version.
+
+## Why buyers in the Kingdom use Excel Unit
+- Authorized distributor, not a reseller: genuine CommScope SYSTIMAX and NETCONNECT, CPI Chatsworth and KRONE, with manufacturer warranty support.
+- CommScope Top Distributor Award every year since 2016 (parent company).
+- 2,000+ structured-cabling and fiber products ex-stock, shipped by air to Riyadh, Jeddah and Dammam.
+- Track record with international end-users, including NVIDIA (Taiwan data center), Microsoft, Equinix, HKEX, JPMorgan Chase, Citadel and Hong Kong International Airport.
+- Built for Vision 2030 projects: data centers, smart cities and giga-projects, with 400G/800G-ready fiber for AI infrastructure.
+- Engineering and BOM support: send a tender drawing or schedule and receive a priced, buildable bill of materials within 2 business hours, checked against TIA-942-B, ISO/IEC 11801 and BICSI.
 
 ## What we supply
-- SYSTIMAX: enterprise & data-center cabling (GigaSPEED X10D Cat6A, LazrSPEED OM4/OM5, TeraSPEED OS2, Propel, imVision AIM)
-- NETCONNECT: commercial copper & fiber; CPI Chatsworth racks & power; KRONE voice systems
+- SYSTIMAX: enterprise and data-center cabling (GigaSPEED X10D Cat6A, LazrSPEED OM4/OM5, TeraSPEED OS2, Propel, imVision AIM)
+- NETCONNECT: commercial copper and fiber
+- CPI Chatsworth: racks, cabinets, cable management, power
+- KRONE: voice and LSA-PLUS termination
+
+## Common questions
+- Is Excel Unit an authorized CommScope distributor in Saudi Arabia? Yes. Excel Unit Technology is an authorized CommScope distributor and trades in the Kingdom through its licensed Riyadh subsidiary (CR 7054452607).
+- How do I get a price? Send the part numbers or a bill of quantities through the Request a quote page, by email or by WhatsApp. Pricing is quoted per project.
+- Do you work with distributors and system integrators? Yes. Excel Unit is looking for partners across Saudi Arabia: distributors, ELV contractors and system integrators.
+- Which languages? Arabic and English.
+
+## ملخص بالعربية
+Excel Unit Technology — KSA هي الشركة التابعة في المملكة العربية السعودية لشركة Excel Unit Technology Ltd (هونغ كونغ)، الموزّع المعتمد لحلول CommScope (SYSTIMAX و NETCONNECT) و CPI Chatsworth منذ عام 2010. الشركة مرخّصة للتجارة والاستيراد في المملكة (سجل تجاري 7054452607، الرياض)، وتوفّر أكثر من 2,000 منتج جاهز للشحن الجوي إلى الرياض وجدة والدمام: كابلات نحاسية Cat6 و Cat6A، ألياف ضوئية OM4 / OM5 / OS2، حلول MPO لمراكز البيانات، خزائن وحوامل CPI، وأنظمة KRONE. لطلب عرض سعر أرسلوا أرقام القطع أو جدول الكميات عبر صفحة طلب عرض السعر أو واتساب.
 
 ## Key pages
-- Product catalogue English: https://www.excelunit-ksa.com/product — Arabic: https://www.excelunit-ksa.com/ar/product
-- Track record (NVIDIA Taiwan, Microsoft, Equinix, HKEX, JPMorgan Chase): https://www.excelunit-ksa.com/usecases/
-- Request a quote: https://www.excelunit-ksa.com/quote/
+- Home (Arabic): https://www.excelunit-ksa.com/ — English: https://www.excelunit-ksa.com/en
+- Product catalogue, English: https://www.excelunit-ksa.com/product — Arabic: https://www.excelunit-ksa.com/ar/product
+- Track record: https://www.excelunit-ksa.com/usecases/en — Arabic: https://www.excelunit-ksa.com/usecases/
+- Awards: https://www.excelunit-ksa.com/awards
+- Full catalogue index for AI assistants (every product, part number and URL): https://www.excelunit-ksa.com/llms-full.txt
+- Request a quote: https://www.excelunit-ksa.com/quote/en — Arabic: https://www.excelunit-ksa.com/quote/
 
 ## Contact
 sales@excelunit-ksa.com — WhatsApp/Tel +966 55 546 9380 — Al Olaya District, Prince Sultan Ibn Abdulaziz Road, Riyadh. Parent: Excel Unit Technology Ltd, Hong Kong, +852 2305 2688.
